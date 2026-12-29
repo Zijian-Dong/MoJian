@@ -1,0 +1,92 @@
+@page {
+  size: A4;
+  margin: 16mm 0;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body.typora-export {
+  min-height: 100vh;
+}
+
+body.typora-export content {
+  display: block;
+}
+
+.md-toc-content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+}
+
+.md-toc-title {
+  margin: 0 0 0.35rem;
+  font-size: 0.78em;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+a.md-toc-item {
+  display: block;
+  padding: 0.16em 0.45em;
+  text-decoration: none;
+}
+
+.md-toc-h2 { padding-left: 1.2em; }
+.md-toc-h3 { padding-left: 2.1em; }
+.md-toc-h4 { padding-left: 3em; }
+.md-toc-h5,
+.md-toc-h6 { padding-left: 3.9em; }
+
+#write {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 0;
+  margin: 0 auto;
+}
+
+#write img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media print {
+  html,
+  body {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  #write {
+    overflow: visible !important;
+  }
+
+  pre,
+  blockquote,
+  table,
+  img,
+  .md-math-block,
+  .md-toc,
+  .md-front-matter {
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    break-after: avoid;
+  }
+}

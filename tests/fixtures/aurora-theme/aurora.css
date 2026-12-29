@@ -1,0 +1,117 @@
+/* A Typora-style theme used by the automated compatibility test. */
+@font-face {
+  font-family: "Mojian Aurora";
+  src: url("assets/aurora-font.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-color: #f3ede2;
+  --text-color: #2b2a27;
+  --primary-color: #0c5a50;
+  --accent: #0c5a50;
+  --monospace: "Consolas", monospace;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  color: var(--text-color);
+  background-color: var(--bg-color);
+  background-image: url("assets/paper.svg");
+  background-size: 140px 140px;
+  font-family: "Mojian Aurora", Georgia, "Microsoft YaHei", serif;
+  line-height: 1.8;
+}
+
+#write {
+  max-width: 760px;
+  padding: 46px 44px 120px;
+}
+
+#write h1 {
+  padding-bottom: 10px;
+  border-bottom: 2px solid var(--primary-color);
+  color: #9b2c2c;
+  font-family: "Mojian Aurora", Georgia, "Microsoft YaHei", serif;
+  font-size: 40px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+#write h2 {
+  color: var(--primary-color);
+  font-family: Georgia, "Microsoft YaHei", serif;
+  font-size: 25px;
+}
+
+#write a {
+  color: #a33a2b;
+  text-decoration: underline;
+}
+
+#write blockquote {
+  margin: 20px 0;
+  padding: 10px 22px;
+  border-left: 5px solid var(--primary-color);
+  background: #e4ede8;
+  color: #17453d;
+  font-style: italic;
+}
+
+#write :not(pre) > code {
+  padding: 1px 5px;
+  border-radius: 3px;
+  background: #e7ded0;
+  color: #7a301d;
+  font-family: var(--monospace);
+}
+
+#write pre.md-fences {
+  padding: 18px 20px;
+  border: 1px solid #1c3d36;
+  border-radius: 5px;
+  background: #10221e;
+  color: #e8f0eb;
+  font-family: var(--monospace);
+  font-size: 14px;
+  line-height: 1.65;
+}
+
+#write .cm-keyword {
+  color: #ff7a59;
+}
+
+#write .cm-string {
+  color: #a6e3a1;
+}
+
+#write .cm-comment {
+  color: #7a958e;
+}
+
+#write table {
+  border-collapse: collapse;
+}
+
+#write th,
+#write td {
+  padding: 8px 12px;
+  border: 1px solid #b9c9c2;
+}
+
+#write th {
+  background: #dfeae4;
+  color: #0c5a50;
+}
+
+@media (max-width: 760px) {
+  #write {
+    padding: 30px 24px 90px;
+  }
+}
